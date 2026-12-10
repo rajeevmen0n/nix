@@ -16,10 +16,12 @@ in {
     ./nixos/minecraft.nix
     ./nixos/needledrop
     ./nixos/nginx.nix
+    ./nixos/rex.nix
     ./nixos/headscale
     ./nixos/headplane.nix
 
     ../../nixos/base.nix
+    ../../nixos/private.nix
     ../../nixos/system/networking.nix
     ../../nixos/system/sops.nix
     ../../nixos/system/systemd-boot.nix

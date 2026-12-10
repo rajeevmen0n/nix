@@ -20,6 +20,10 @@
       inputs.home-manager.follows = "home-manager";
     };
     nix-minecraft.url = "github:Infinidoge/nix-minecraft";
+    rex = {
+      url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -173,6 +177,7 @@
           home-manager = inputs.home-manager;
           modules = [
             inputs.nix-minecraft.nixosModules.minecraft-servers
+            inputs.rex.nixosModules.default
           ];
           privateModules = [ inputs.nix-private.nixosModules.mainframe ];
           overlays = [ neovimOverlay unstableOverlay inputs.nix-minecraft.overlay ];
