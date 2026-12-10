@@ -7,6 +7,10 @@ let
   users = import ../../config/users.nix;
 in
 {
+  imports = [
+    ./darwin/rex.nix
+  ];
+
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   nixpkgs.config.allowUnfree = true;
