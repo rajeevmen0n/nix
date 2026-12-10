@@ -30,6 +30,8 @@ in
     };
   };
 
+  services.tailscale.enable = true;
+
   homebrew = {
     enable = true;
     onActivation = {
